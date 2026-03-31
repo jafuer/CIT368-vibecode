@@ -1,0 +1,13 @@
+1. Hardcoded password and username, used environment variable to fix
+
+2. Added sha-256 hash for passwords and aes-256 encryption for other login info
+
+3. Partitioned code
+
+4. Added login and logout logic (dont know why it didnt start with that)
+
+5. Added sanitization and validation for login input
+
+6. Added unit test for injection and malicious input
+
+7. Added a try catch for db connection and encryption
